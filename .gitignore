@@ -1,0 +1,7 @@
+app
+*.o
+*.out
+*.exe
+build/
+.vscode/
+.DS_Store
