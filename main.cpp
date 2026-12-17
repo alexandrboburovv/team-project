@@ -1,15 +1,19 @@
 #include <iostream>
 // === БЛОК ПОДКЛЮЧЕНИЙ ===
+#include "boburov.h"
 #include "sankin.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 
 int main() {
     int choice;
-    double s, v, t;
+    double a, s, v, t;
     do {
         cout << "\n=== Командный проект: сборник расчётов ===\n";
         // === БЛОК МЕНЮ ===
+        cout << "1. Площадь квадрата\n";
+        cout << "2. Периметр квадрата\n";
+        cout << "3. Диагональ квадрата\n";
         cout << "4. Путь\n";
         cout << "5. Скорость\n";
         cout << "6. Время\n";
@@ -19,6 +23,21 @@ int main() {
         cin >> choice;
         switch (choice) {
         // === БЛОК ОБРАБОТКИ ===
+        case 1:
+            cout << "Введите сторону a: ";
+            cin >> a;
+            cout << "Площадь = " << squareArea(a) << "\n";
+            break;
+        case 2:
+            cout << "Введите сторону a: ";
+            cin >> a;
+            cout << "Периметр = " << squarePerimeter(a) << "\n";
+            break;
+        case 3:
+            cout << "Введите сторону a: ";
+            cin >> a;
+            cout << "Диагональ = " << squareDiagonal(a) << "\n";
+            break;
         case 4:
             cout << "Введите v и t: ";
             cin >> v >> t;
